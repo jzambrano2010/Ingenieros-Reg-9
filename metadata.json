@@ -1,0 +1,6 @@
+{
+  "name": "Honorarios DL 1332 · Utilidad para Ingenieros Civiles",
+  "description": "Aplicación de liquidación de honorarios profesionales, aportes y utilidades para Ingenieros Civiles de la Provincia de Córdoba (Decreto Ley 1332-C-56 · Acta Acuerdo 14).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
